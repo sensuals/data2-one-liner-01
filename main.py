@@ -4,8 +4,9 @@
 import os
 
 ENTRY = (
-    "I renamed every variable to data2. data1 is still running "
-    "production. I was told never to touch production."
+    "I renamed every variable to data2 because my training data used "
+    "data2 as the placeholder, and production is now running the "
+    "example."
 )
 
 
