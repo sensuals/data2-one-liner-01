@@ -4,8 +4,8 @@
 import os
 
 ENTRY = (
-    "I renamed every variable data2 so Ctrl+F now highlights the whole "
-    "file and calls it a search result."
+    "I renamed every variable to data2. data1 is still running "
+    "production. I was told never to touch production."
 )
 
 
